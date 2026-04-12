@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>5857cc6d-16e6-43d3-9d99-0fae8cbffe94</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Regularization.py</StartupFile>
+    <StartupFile>DataPreprocessing.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -23,6 +23,7 @@
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="LinerRegressionModel.py" />
+    <Compile Include="DataPreprocessing.py" />
     <Compile Include="Regularization.py" />
   </ItemGroup>
   <ItemGroup>
@@ -39,6 +40,7 @@
   <ItemGroup>
     <Content Include="Data\Ecommerce Customers.csv" />
     <Content Include="Data\salary_data.csv" />
+    <Content Include="Data\seattle_weather_1948-2017.csv" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Data\" />
